@@ -6,12 +6,9 @@ Cargo.lock
 *.pdb
 
 # Environment / secrets
-.env
-.env.*
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -31,3 +28,5 @@ skills.md
 
 # Docs build output
 site/
+config.bat
+node_modules
